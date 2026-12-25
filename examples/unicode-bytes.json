@@ -1,0 +1,26 @@
+{
+  "source": "A🙂가\nA🙂가\nEND",
+  "source_sha256": "a6ffed6557e8363cf271ed1a7a1a5643b25c52766df7d7a1a4fee822785009e4",
+  "offset_unit": "utf8-byte",
+  "coverage_mode": "complete",
+  "chunks": [
+    {
+      "id": "c0",
+      "start": 0,
+      "end": 9,
+      "text": "A🙂가\n"
+    },
+    {
+      "id": "c1",
+      "start": 9,
+      "end": 18,
+      "text": "A🙂가\n"
+    },
+    {
+      "id": "c2",
+      "start": 18,
+      "end": 21,
+      "text": "END"
+    }
+  ]
+}
